@@ -17,7 +17,7 @@
 ## Overview
 
 <p align="center">
-  <img src="assets/teaser.jpg" width="95%" alt="teaser">
+  <img src="assets/teaser_v2.jpg" width="95%" alt="teaser">
 </p>
 
 Existing 3D affordance grounding methods either rely on discriminative models, which localize precisely but tend to miss affordance regions under training-distribution bias, or use an LLM as the predictor, which brings open-world semantics but decodes the mask from a single compressed token.
@@ -30,7 +30,7 @@ Existing 3D affordance grounding methods either rely on discriminative models, w
 ## Qualitative Results
 
 <p align="center">
-  <img src="assets/qualitative_piadv2.jpg" width="95%" alt="qualitative comparison on PIADv2">
+  <img src="assets/qualitative_piadv2_v2.jpg" width="95%" alt="qualitative comparison on PIADv2">
   <br>
   <em>Comparison with previous methods on PIADv2 (left: Seen, right: Unseen).</em>
 </p>
